@@ -2,6 +2,7 @@ Three model architecture used here are : 1)EfficientNET 2)DenseNet 3)ResNet
 
 
 1)EfficientNet is used because of its compound scaling method where it balances depth,width and resolution.
+
 Accuracy: 0.9108
 
 Precision: 0.9116
